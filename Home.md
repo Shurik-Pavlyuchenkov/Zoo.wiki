@@ -1,5 +1,18 @@
 <h1>Welcome to the Zoo wiki!</h1>
-Application description zoo.
+
+## First page and Language
+
+Сначала появляется окно приветствия, через несколько секунд вылетает экран с выбором языка. 
+
+![](https://disk.yandex.ru/a/CIWt0TId3Q6fsD/5a1c5f4cd0ac1392b40af37a)
+
+![](https://disk.yandex.ru/a/CIWt0TId3Q6fsD/5a1c5f4cd0ac1392b40af379)
+
+После того, как пользователь выбрал язык, появляется новый экран, на котором он выбирает скачать карту или же работать с ней онлайн.
+
+![](https://disk.yandex.ru/a/CIWt0TId3Q6fsD/5a1c5f4cd0ac1392b40af378)
+
+**Разработчик:** Домашина Александра
 
 ## Settings
 Через главное меню (*название*), которое находится в нижней части экрана, можно перейти в окно настроек (Settings). 
@@ -9,3 +22,4 @@ Application description zoo.
 ![settings](https://pp.userapi.com/c841328/v841328036/3bddb/MkKCuqgyC5k.jpg) 
 
 **Разработчики:** Кучма Марина, Шикова Евгения
+
