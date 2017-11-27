@@ -1,4 +1,5 @@
  First page and Language
+
 Сначала появляется окно приветствия, через несколько секунд вылетает экран с выбором языка. 
 
 https://disk.yandex.ru/a/CIWt0TId3Q6fsD/5a1c5f4cd0ac1392b40af37a
