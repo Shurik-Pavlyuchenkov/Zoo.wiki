@@ -6,7 +6,7 @@
 
 ![](https://pp.userapi.com/c840327/v840327678/2dbb4/qtyY51vlJaU.jpg)
 
-![](https://pp.userapi.com/c840327/v840327678/2dbbc/NrBbi8mnKLI.jpg)
+![](https://pp.userapi.com/c840133/v840133389/54812/emskcLL47to.jpg)
 
 После того, как пользователь выбрал язык, появляется новая страница, на которой он выбирает скачать карту или же работать с ней онлайн.
 
