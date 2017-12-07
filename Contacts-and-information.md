@@ -1,0 +1,1 @@
+![](file:///C:/Users/%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB/Desktop/tvjssTrM1Ss.jpg)
